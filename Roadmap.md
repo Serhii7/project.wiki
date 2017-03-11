@@ -7,10 +7,10 @@ Feature list:
 1. Home(the link to the own pages).
 1. Notification(this page has this element):
 
-  *Likes(When someone taps the heart on your Tweet, that means they like it (or love it)).
-  *Followers ( You'll get the details on this very tab).
-  *Retweets (When someone shares one of your Tweets, you will know about it).
-  *Replies (When someone's got something to say about your Tweet, the reply will show up here.)
+  * Likes(When someone taps the heart on your Tweet, that means they like it (or love it)).
+  * Followers ( You'll get the details on this very tab).
+  * Retweets (When someone shares one of your Tweets, you will know about it).
+  * Replies (When someone's got something to say about your Tweet, the reply will show up here.)
 
 1. Message (you can send a message, get a message from another users)
 1. Search in Twitter(you can search users, information in twitter)
