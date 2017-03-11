@@ -3,6 +3,19 @@ Feature list:
 
 ***
 
+### Users have own page which consists of  elements such as:
+1. Home(the link to the own pages).
+1. Notification(this page has this element):
+  *Likes(When someone taps the heart on your Tweet, that means they like it (or love it)).
+  *Followers ( You'll get the details on this very tab).
+  *Retweets (When someone shares one of your Tweets, you will know about it).
+  *Replies (When someone's got something to say about your Tweet, the reply will show up here.)
+
+1. Message (you can send a message, get a message from another users)
+1. Search in Twitter(you can search users, information in twitter)
+1. You can change and set your setting.
+1. You can set  keyboard shortcuts.
+
 ###   Кожен користувач має свою сторінку, яка складаеться з таких елементів:
 1. Головна(посилання на сторінку користувача).
 1. Сповіщення.
@@ -16,13 +29,27 @@ Feature list:
 1. Сторінка редагування власного профілю
 1. Швидка клавіша додавання твіту
 
+### Your page consists of this blocks:
+
+1. The first is the information about you (avatar, user name, number of tweets, number of your followers, trends)
+1.The second is Tweets(list of your tweets, and other tweets)
+1.The third is 'who to follow'
+
 ### Головна сторінка користувача складається з таких блоків:
 1. Блок профілю(аватор, логін, кількість твітів, скільки читає,актуальні теми)
 1. Блок твітів(твіти, та додавання твіту)
 1. Блок рекомендовані
 
+### Messages(popup, this window can help you to find users and start the conversation )
+
 ### Повідовлення(попап, з можливістю найти користвача та розпочати з ним бесіду)
 
+### A user page consists of this blocks:
+1. An Avatar
+2. An user name
+3. Status
+4. User city
+5.
 ### Сторінка іншого користувача складається з блоків:
 1. Аватора.
 1. Логін
