@@ -6,6 +6,7 @@ Feature list:
 ### Users have own page which consists of  elements such as:
 1. Home(the link to the own pages).
 1. Notification(this page has this element):
+
   *Likes(When someone taps the heart on your Tweet, that means they like it (or love it)).
   *Followers ( You'll get the details on this very tab).
   *Retweets (When someone shares one of your Tweets, you will know about it).
