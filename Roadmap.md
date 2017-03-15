@@ -45,7 +45,7 @@ Feature list:
 1. Add to new Moment
 
 
-###You can do with the user pages the following:
+### You can do with the user pages the following:
 
 1. Add and Remove from the lists
 1. Tweet to an user(To send  messages)
