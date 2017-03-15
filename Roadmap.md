@@ -4,8 +4,8 @@ Feature list:
 ***
 
 ### Users have own page which consists of  elements such as:
-1. Home(the link to the own page).
-1. Notification(this page consists of the elements):
+1. Home (the link to the own page).
+1. Notification (this page consists of the elements):
 
   * Likes (When someone taps the heart on your Tweet, that means they like it (or love it)).
   * Followers.
