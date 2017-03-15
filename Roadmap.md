@@ -13,7 +13,7 @@ Feature list:
   * Replies (When someone's got something to say about your Tweet, the reply will show up here.)
 
 1. Message (you can send a message, get a message from other users)
-1. Search in Twitter(you can search users,and information in twitter)
+1. Search in Twitter (you can search users,and information in twitter)
 1. You can change and set your setting.
 1. You can set  keyboard shortcuts.
 
@@ -21,10 +21,10 @@ Feature list:
 ### Your page consists of this blocks:
 
 1. The first is the information about you (avatar, user name, number of tweets, number of your followers, trends)
-1. The second is Tweets(list of your tweets, and other tweets)
+1. The second is Tweets (list of your tweets, and other tweets)
 1. The third is 'who to follow'
 
-### Messages(popup, this window can help you to find users and start the conversation )
+### Messages (popup, this window can help you to find users and start the conversation )
 
 ### A user page consists of this elements:
 1. An Avatar
@@ -32,7 +32,7 @@ Feature list:
 3. Status
 4. User city
 5. The block(numbers of tweets, numbers of following,numbers of followers,and a buttom following and unfollow the tweets of the user)
-6.The content block(t consists of tweets, Tweets & replies, and Media)
+6. The content block (it consists of tweets, Tweets & replies, and Media)
 
 ### Since tweets you  can do the following:
 1. To Reply
@@ -48,7 +48,7 @@ Feature list:
 ### You can do with the user pages the following:
 
 1. Add and Remove from the lists
-1. Tweet to an user(To send  messages)
+1. Tweet to an user (To send  messages)
 1. Unmute an user
 1. Block
 1. Report
