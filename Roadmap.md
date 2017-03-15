@@ -33,8 +33,8 @@ Feature list:
 ### Your page consists of this blocks:
 
 1. The first is the information about you (avatar, user name, number of tweets, number of your followers, trends)
-1.The second is Tweets(list of your tweets, and other tweets)
-1.The third is 'who to follow'
+1. The second is Tweets(list of your tweets, and other tweets)
+1. The third is 'who to follow'
 
 ### Головна сторінка користувача складається з таких блоків:
 1. Блок профілю(аватор, логін, кількість твітів, скільки читає,актуальні теми)
@@ -45,12 +45,14 @@ Feature list:
 
 ### Повідовлення(попап, з можливістю найти користвача та розпочати з ним бесіду)
 
-### A user page consists of this blocks:
+### A user page consists of this elements:
 1. An Avatar
 2. An user name
 3. Status
 4. User city
-5.
+5. The block(numbers of tweets, numbers of following,numbers of followers,and a buttom following and unfollow the tweets of the user)
+6.The content block(t consists of tweets, Tweets & replies, and Media)
+
 ### Сторінка іншого користувача складається з блоків:
 1. Аватора.
 1. Логін
