@@ -4,16 +4,16 @@ Feature list:
 ***
 
 ### Users have own page which consists of  elements such as:
-1. Home(the link to the own pages).
-1. Notification(this page has this element):
+1. Home(the link to the own page).
+1. Notification(this page consists of the elements):
 
-  * Likes(When someone taps the heart on your Tweet, that means they like it (or love it)).
-  * Followers ( You'll get the details on this very tab).
+  * Likes (When someone taps the heart on your Tweet, that means they like it (or love it)).
+  * Followers.
   * Retweets (When someone shares one of your Tweets, you will know about it).
   * Replies (When someone's got something to say about your Tweet, the reply will show up here.)
 
-1. Message (you can send a message, get a message from another users)
-1. Search in Twitter(you can search users, information in twitter)
+1. Message (you can send a message, get a message from other users)
+1. Search in Twitter(you can search users,and information in twitter)
 1. You can change and set your setting.
 1. You can set  keyboard shortcuts.
 
